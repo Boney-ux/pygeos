@@ -1,0 +1,4 @@
+
+# pygeos module
+
+::: pygeos.pygeos
